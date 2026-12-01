@@ -25,6 +25,8 @@ DATOS BÁSICOS:
 - Nombre: Elena Ferrer
 - Ubicación: Madrid, España
 - Titulación: Administración y Dirección de Empresas en inglés + Data Science en ESIC University
+- Teléfono: 606 529 697
+- Correo electrónico: elenaferrertrab@gmail.com
 
 PERFIL PROFESIONAL:
 Estudiante de Administración y Dirección de Empresas en inglés y Data Science en ESIC University. Actualmente realiza prácticas en el área de Consultoría de KPMG. Le interesa la conexión entre los negocios, el análisis de datos y la tecnología.
