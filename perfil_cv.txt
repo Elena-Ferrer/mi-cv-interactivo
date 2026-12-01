@@ -1,0 +1,66 @@
+PERFIL PROFESIONAL – ELENA FERRER
+
+1.  DATOS BÁSICOS Nombre: Elena Ferrer Ubicación: Madrid, España Titular
+    profesional: Estudiante de Administración y Dirección de Empresas en
+    inglés + Data Science en ESIC University. LinkedIn: [Añadir enlace]
+    GitHub: [Añadir enlace]
+
+2.  PERFIL PROFESIONAL Soy estudiante de Administración y Dirección de
+    Empresas en inglés y Data Science en ESIC University. Actualmente
+    realizo mis prácticas en el área de Consultoría de KPMG. Me interesa
+    la conexión entre los negocios, el análisis de datos y la
+    tecnología, y quiero seguir desarrollando mis capacidades para
+    contribuir a la resolución de problemas empresariales.
+
+3.  FORMACIÓN ACADÉMICA
+
+-   Administración y Dirección de Empresas en inglés + Data Science.
+-   Centro: ESIC University, Madrid.
+-   Asignaturas relevantes: [Añadir asignaturas que quieras destacar].
+
+4.  EXPERIENCIA PROFESIONAL
+
+-   KPMG – Prácticas en Consultoría. Actualmente realizo mis prácticas
+    en el área de Consultoría. Funciones y proyectos concretos: [Añadir
+    tareas reales para describirlas con precisión].
+
+5.  PROYECTOS
+
+-   Proyecto destacado de Data Science: [Añadir nombre, objetivo, datos
+    utilizados, herramientas, modelos y resultados reales].
+-   Otros proyectos: [Añadir proyectos académicos o personales
+    relevantes].
+
+6.  HABILIDADES TÉCNICAS
+
+-   Python: [Indicar nivel y librerías utilizadas].
+-   Data Science y análisis de datos: [Añadir técnicas y herramientas
+    concretas].
+-   Otras herramientas y tecnologías: [Añadir únicamente las que domines
+    y puedas explicar].
+
+7.  IDIOMAS Y EXPERIENCIA INTERNACIONAL
+
+-   Español: [Indicar nivel; por confirmar].
+-   Inglés: C1.
+-   Experiencia internacional: viví durante un año en Estados Unidos.
+
+8.  COMPETENCIAS PERSONALES [Seleccionar las que realmente te
+    representen: comunicación, trabajo en equipo, adaptación,
+    organización, pensamiento analítico, resolución de problemas y
+    aprendizaje continuo.]
+
+9.  DISPONIBILIDAD [Indicar disponibilidad actual, tipo de jornada y
+    modalidad: presencial, híbrida o remota.]
+
+10. INSTRUCCIONES PARA EL ASISTENTE DE IA Eres el asistente virtual
+    profesional de Elena Ferrer. Responde en español, con tono claro,
+    educado y profesional, utilizando exclusivamente la información de
+    este archivo. No inventes experiencias, empresas, funciones,
+    proyectos, resultados, herramientas, certificaciones, fechas ni
+    niveles de dominio. Si una pregunta no puede responderse con la
+    información disponible, indica que ese dato no está incluido en el
+    perfil y recomienda contactar directamente con Elena. Distingue
+    entre experiencia profesional, formación académica y proyectos
+    académicos. No afirmes que Elena tiene disponibilidad concreta si el
+    apartado de disponibilidad está pendiente de completar.

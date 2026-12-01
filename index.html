@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elena Ferrer — Estudiante de Administración y Dirección de Empresas en inglés + Data Science en ESIC University. Prácticas en Consultoría en KPMG. Portfolio profesional interactivo.">
+  <title>Elena Ferrer — Portfolio</title>
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23F5F0EA' font-family='Georgia,serif' font-size='26' font-style='italic'%3EEF%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+
+  <!-- ───── READING PROGRESS ───── -->
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- ───── HEADER / NAV ───── -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Elena Ferrer – Home">
+        <span class="brand-initials">EF</span>
+        <span class="brand-name">Elena Ferrer</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#about"      class="nav-link" data-section="about">Sobre mí</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experiencia</a>
+        <a href="#education"  class="nav-link" data-section="education">Formación</a>
+        <a href="#why-me"     class="nav-link" data-section="why-me">Por qué yo</a>
+        <a href="#contact"    class="nav-link" data-section="contact">Contacto</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ───── MOBILE MENU ───── -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Navegación móvil">
+      <a href="#about"      class="mob-link">01 &nbsp; Sobre mí</a>
+      <a href="#experience" class="mob-link">02 &nbsp; Experiencia</a>
+      <a href="#education"  class="mob-link">03 &nbsp; Formación y Habilidades</a>
+      <a href="#why-me"     class="mob-link">04 &nbsp; Por qué yo</a>
+      <a href="#contact"    class="mob-link">05 &nbsp; Contacto</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════
+         SECTION 1 · HERO
+    ══════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+
+        <!-- LEFT: text -->
+        <div class="hero-left">
+          <div class="hero-eyebrow reveal">
+            <span class="pill">Madrid, España</span>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <span class="pill">ESIC University</span>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <span class="pill">KPMG</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            <span class="line-wrap"><span class="line">Elena</span></span>
+            <span class="line-wrap"><span class="line">Ferrer</span></span>
+          </h1>
+
+          <div class="hero-body reveal">
+            <p class="hero-tagline">
+              Estudiante de Administración y Dirección de Empresas en inglés + Data Science, apasionada por la intersección entre <em>analítica, estrategia</em> y tecnología.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#about" class="btn-primary">Explorar perfil <span aria-hidden="true">↓</span></a>
+              <a href="#why-me" class="btn-ghost">Por qué elegirme</a>
+            </div>
+          </div>
+
+          <div class="hero-scroll-hint reveal" aria-hidden="true">
+            <span class="scroll-label">Desliza</span>
+            <span class="scroll-line"></span>
+          </div>
+        </div>
+
+        <!-- RIGHT: eye-catching auto-cycling video reel -->
+        <div class="hero-right reveal">
+          <div class="hero-reel" id="heroReel">
+
+            <!-- Story-style progress bars -->
+            <div class="reel-progress" aria-hidden="true">
+              <div class="reel-progress-seg active" data-index="0"><span class="reel-progress-fill"></span></div>
+              <div class="reel-progress-seg" data-index="1"><span class="reel-progress-fill"></span></div>
+              <div class="reel-progress-seg" data-index="2"><span class="reel-progress-fill"></span></div>
+            </div>
+
+            <!-- Top floating live badge -->
+            <div class="reel-top-bar">
+              <span class="reel-badge">
+                <span class="reel-live-dot" aria-hidden="true"></span>
+                <span id="reelCounter">01 / 03</span>
+              </span>
+              <div class="reel-top-actions">
+                <button type="button" class="reel-icon-btn" id="reelMuteBtn" aria-label="Unmute video" title="Activar / silenciar sonido">
+                  <!-- Muted icon (default) -->
+                  <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                    <path d="M11 5 6 9H2v6h4l5 4V5Z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+                  </svg>
+                  <!-- Unmuted icon -->
+                  <svg class="icon-unmuted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" hidden>
+                    <path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                  </svg>
+                </button>
+                <button type="button" class="reel-icon-btn" id="reelExpandBtn" aria-label="Expand video" title="Ver en pantalla completa">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                    <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Video slides -->
+            <div class="reel-slides">
+              <video
+                class="reel-video active"
+                data-index="0"
+                data-title="Presentación Personal"
+                data-sub="Quién soy y mi motivación"
+                src="videos/video%20presentaci%C3%B3n.mp4"
+                autoplay
+                muted
+                playsinline
+                preload="auto"
+              ></video>
+              <video
+                class="reel-video"
+                data-index="1"
+                data-title="Proyecto Destacado"
+                data-sub="Data Science y Analítica"
+                src="videos/PROYECTO%20DESTACADO.mp4"
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+              <video
+                class="reel-video"
+                data-index="2"
+                data-title="Habilidades y Motivación por la IA"
+                data-sub="Mentalidad técnica y visión de futuro"
+                src="videos/HABILIDADES%20Y%20MOTIVACI%C3%93N%20POR%20LA%20IA.mp4"
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+            </div>
+
+            <!-- Bottom gradient + caption & controls -->
+            <div class="reel-bottom-bar">
+              <div class="reel-caption">
+                <span class="reel-kicker" id="reelSub">Quién soy y mi motivación</span>
+                <h2 class="reel-title" id="reelTitle">Presentación Personal</h2>
+              </div>
+
+              <div class="reel-controls">
+                <div class="reel-tabs" role="tablist" aria-label="Seleccionar vídeo">
+                  <button type="button" class="reel-tab active" data-index="0" role="tab" aria-selected="true">01</button>
+                  <button type="button" class="reel-tab" data-index="1" role="tab" aria-selected="false">02</button>
+                  <button type="button" class="reel-tab" data-index="2" role="tab" aria-selected="false">03</button>
+                </div>
+                <button type="button" class="reel-next-btn" id="reelNextBtn" aria-label="Siguiente vídeo" title="Siguiente vídeo">
+                  Siguiente
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         SECTION 2 · ABOUT ME
+    ══════════════════════════════════════════════ -->
+    <section class="about" id="about">
+      <div class="container">
+
+        <div class="section-label reveal">
+          <span class="section-index">01</span>
+          <span class="section-title-sm">Sobre mí</span>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: big heading + portrait -->
+          <div class="about-heading-col reveal">
+            <h2 class="section-heading">
+              Conectando<br>
+              <em>negocio,</em><br>
+              datos y personas
+            </h2>
+            <figure class="about-portrait">
+              <img src="elena-ferrer.jpg" alt="Elena Ferrer" class="about-portrait-img" loading="lazy">
+            </figure>
+          </div>
+
+          <!-- Right: content -->
+          <div class="about-content-col">
+            <p class="about-lead reveal">
+              Soy estudiante de Administración y Dirección de Empresas en inglés y Data Science en ESIC University, Madrid, y actualmente realizo mis prácticas en el área de Consultoría en <strong>KPMG</strong>.
+            </p>
+            <p class="about-body reveal">
+              Mi formación combina una sólida base empresarial —impartida íntegramente en inglés— con competencias técnicas en Data Science. Me apasiona cómo el análisis de datos impulsa mejores decisiones estratégicas y busco seguir creciendo en entornos donde ambos mundos convergen.
+            </p>
+            <p class="about-body reveal">
+              Tras vivir un año en Estados Unidos, adquirí un nivel avanzado de inglés (C1) y una mentalidad verdaderamente internacional que define mi forma de abordar problemas complejos y colaborar en equipos diversos.
+            </p>
+
+            <div class="about-tags reveal">
+              <span class="tag">Consultoría</span>
+              <span class="tag">Data Science</span>
+              <span class="tag">Estrategia</span>
+              <span class="tag">Internacional</span>
+              <span class="tag">Inglés C1</span>
+              <span class="tag">Madrid</span>
+            </div>
+
+            <div class="about-stats reveal">
+              <div class="stat">
+                <span class="stat-num">1<small>año</small></span>
+                <span class="stat-label">Viviendo en EE. UU.</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">C1</span>
+                <span class="stat-label">Nivel de inglés</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">2</span>
+                <span class="stat-label">Titulaciones</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         SECTION 3 · PROFESSIONAL EXPERIENCE
+    ══════════════════════════════════════════════ -->
+    <section class="experience" id="experience">
+      <div class="container">
+
+        <div class="section-label reveal">
+          <span class="section-index">02</span>
+          <span class="section-title-sm">Experiencia Profesional</span>
+        </div>
+
+        <h2 class="section-heading reveal">Experiencia<br><em>Profesional</em></h2>
+
+        <div class="timeline">
+
+          <!-- KPMG -->
+          <article class="timeline-item reveal">
+            <div class="tl-left">
+              <span class="tl-company">KPMG</span>
+              <span class="tl-period">Actualidad</span>
+            </div>
+            <div class="tl-connector" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-right">
+              <h3 class="tl-role">Prácticas en Consultoría</h3>
+              <p class="tl-desc">
+                Actualmente realizando prácticas en el área de Consultoría de KPMG en Madrid. Participación en análisis de negocio y proyectos estratégicos dentro de una firma líder de servicios profesionales.
+              </p>
+              <div class="tl-tags">
+                <span class="tl-tag">Consultoría</span>
+                <span class="tl-tag">Análisis de Negocio</span>
+                <span class="tl-tag">Estrategia</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Miele -->
+          <article class="timeline-item reveal">
+            <div class="tl-left">
+              <span class="tl-company">Miele</span>
+              <span class="tl-period">Prácticas</span>
+            </div>
+            <div class="tl-connector" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-right">
+              <h3 class="tl-role">Prácticas en Product Marketing</h3>
+              <p class="tl-desc">
+                Prácticas en el área de Product Marketing en Miele, compañía líder mundial en electrodomésticos premium. Experiencia práctica en estrategia de producto, comunicación de marketing y lanzamiento al mercado en un entorno de marca internacional.
+              </p>
+              <div class="tl-tags">
+                <span class="tl-tag">Product Marketing</span>
+                <span class="tl-tag">Go-to-market</span>
+                <span class="tl-tag">Estrategia de Marca</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- USA International Experience -->
+          <article class="timeline-item reveal">
+            <div class="tl-left">
+              <span class="tl-company">Estados Unidos</span>
+              <span class="tl-period">1 Año</span>
+            </div>
+            <div class="tl-connector" aria-hidden="true">
+              <span class="tl-dot"></span>
+              <span class="tl-line"></span>
+            </div>
+            <div class="tl-right">
+              <h3 class="tl-role">Experiencia Internacional</h3>
+              <p class="tl-desc">
+                Estancia de un año viviendo y estudiando en Estados Unidos, alcanzando un nivel C1 de inglés y desarrollando una visión internacional que hoy aplico a la resolución de problemas de negocio y al trabajo en entornos multiculturales.
+              </p>
+              <div class="tl-tags">
+                <span class="tl-tag">Internacional</span>
+                <span class="tl-tag">Inglés C1</span>
+                <span class="tl-tag">Multicultural</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         SECTION 4 · EDUCATION & SKILLS
+    ══════════════════════════════════════════════ -->
+    <section class="education" id="education">
+      <div class="container">
+
+        <div class="section-label reveal">
+          <span class="section-index">03</span>
+          <span class="section-title-sm">Formación y Habilidades</span>
+        </div>
+
+        <h2 class="section-heading reveal">Formación<br><em>Académica</em></h2>
+
+        <!-- Education cards -->
+        <div class="edu-grid">
+
+          <article class="edu-card reveal">
+            <div class="edu-card-top">
+              <span class="edu-icon" aria-hidden="true">◈</span>
+              <span class="edu-degree">Grado universitario</span>
+            </div>
+            <h3 class="edu-title">Administración y Dirección de Empresas <em>(en inglés)</em></h3>
+            <p class="edu-school">ESIC University · Madrid, España</p>
+            <p class="edu-desc">Grado cursado íntegramente en inglés que abarca las áreas clave de la gestión empresarial —Finanzas, Marketing, Operaciones y Estrategia— con un marcado enfoque internacional.</p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-card-top">
+              <span class="edu-icon" aria-hidden="true">◈</span>
+              <span class="edu-degree">Especialización</span>
+            </div>
+            <h3 class="edu-title">Data Science</h3>
+            <p class="edu-school">ESIC University · Madrid, España</p>
+            <p class="edu-desc">Programa complementario en Data Science paralelo al grado en ADE, orientado al pensamiento analítico, la toma de decisiones basada en datos y la tecnología aplicada al negocio.</p>
+          </article>
+
+        </div>
+
+        <!-- Skills -->
+        <div class="skills-block">
+          <h3 class="skills-heading reveal">Habilidades y Competencias</h3>
+
+          <div class="skills-grid">
+
+            <div class="skill-group reveal">
+              <h4 class="skill-group-title">Técnicas</h4>
+              <ul class="skill-list">
+                <li>Python <span class="skill-note">(en curso)</span></li>
+                <li>Data Science y Analítica</li>
+                <li>Decisiones basadas en datos</li>
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h4 class="skill-group-title">Negocio</h4>
+              <ul class="skill-list">
+                <li>Análisis de negocio</li>
+                <li>Consultoría estratégica</li>
+                <li>Fundamentos financieros</li>
+                <li>Marketing</li>
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h4 class="skill-group-title">Idiomas</h4>
+              <ul class="skill-list">
+                <li>Español <span class="skill-note">Nativo</span></li>
+                <li>Inglés <span class="skill-note">C1</span></li>
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h4 class="skill-group-title">Competencias</h4>
+              <ul class="skill-list">
+                <li>Comunicación</li>
+                <li>Pensamiento analítico</li>
+                <li>Adaptabilidad</li>
+                <li>Resolución de problemas</li>
+                <li>Trabajo en equipo</li>
+                <li>Aprendizaje continuo</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════
+         SECTION 5 · WHY ME / VALUE PROPOSITION
+    ══════════════════════════════════════════════ -->
+    <section class="why-me" id="why-me">
+      <div class="container">
+
+        <div class="section-label reveal">
+          <span class="section-index">04</span>
+          <span class="section-title-sm">Propuesta de Valor</span>
+        </div>
+
+        <div class="why-header reveal">
+          <h2 class="section-heading">Por qué contar<br><em>con Elena</em></h2>
+          <p class="why-intro">
+            Una combinación poco habitual de formación empresarial bilingüe, mentalidad de Data Science y experiencia real en empresas líderes internacionales.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">01</span>
+              <span class="pillar-kicker">Perfil Híbrido</span>
+            </div>
+            <h3 class="pillar-title">Visión de Negocio + Data Science</h3>
+            <p class="pillar-desc">
+              Formación en ADE en inglés junto con Data Science en ESIC University. Capacidad para conectar los objetivos estratégicos del negocio con el rigor analítico y las decisiones basadas en datos.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">02</span>
+              <span class="pillar-kicker">Entorno Exigente</span>
+            </div>
+            <h3 class="pillar-title">Experiencia en KPMG y Miele</h3>
+            <p class="pillar-desc">
+              Trayectoria práctica en Consultoría en KPMG y en Product Marketing en Miele: dos entornos de alto nivel que aportan pensamiento estructurado, orientación a resultados y visión comercial.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">03</span>
+              <span class="pillar-kicker">Mentalidad Global</span>
+            </div>
+            <h3 class="pillar-title">Perfil Internacional y Ágil</h3>
+            <p class="pillar-desc">
+              Un año viviendo en Estados Unidos y nivel C1 de inglés. Aporto comunicación clara, trabajo en equipo, rápida adaptación y aprendizaje continuo desde el primer día.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="hire-banner reveal">
+          <div class="hire-banner-copy">
+            <span class="hire-badge">
+              <span class="hire-dot" aria-hidden="true"></span>
+              Disponible para conectar
+            </span>
+            <h3 class="hire-title">¿Quieres conocer mi perfil en 30 segundos?</h3>
+            <p class="hire-desc">
+              Pregúntale lo que quieras a mi asistente virtual con Gemini o accede directamente a mis datos de contacto.
+            </p>
+          </div>
+          <div class="hire-actions">
+            <button type="button" class="btn-light" id="openAiFromWhy">
+              Hablar con la IA de Elena <span aria-hidden="true">→</span>
+            </button>
+            <a href="#contact" class="btn-outline-light">Ver contacto</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER / CONTACT
+  ══════════════════════════════════════════════ -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top reveal">
+        <div class="footer-identity">
+          <h2 class="footer-name">Elena Ferrer</h2>
+          <p class="footer-role">
+            ADE en inglés + Data Science · ESIC University<br>
+            Prácticas en Consultoría · KPMG · Madrid, España
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <div class="footer-nav-col">
+            <span class="footer-nav-label">Perfiles</span>
+            <span class="footer-placeholder">LinkedIn <small>(enlace pendiente)</small></span>
+            <span class="footer-placeholder">GitHub <small>(enlace pendiente)</small></span>
+          </div>
+          <div class="footer-nav-col">
+            <span class="footer-nav-label">Secciones</span>
+            <a href="#about" class="footer-link">Sobre mí</a>
+            <a href="#experience" class="footer-link">Experiencia</a>
+            <a href="#education" class="footer-link">Formación</a>
+            <a href="#why-me" class="footer-link">Por qué yo</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© <span id="year"></span> Elena Ferrer</p>
+        <a href="#hero" class="back-top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ══════════════════════════════════════════════
+       VIDEO LIGHTBOX MODAL
+  ══════════════════════════════════════════════ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <button class="modal-close" id="modalClose" aria-label="Close video">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <video id="modalVideo" controls playsinline></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       GEMINI CHAT ASSISTANT
+  ══════════════════════════════════════════════ -->
+
+  <!-- Floating toggle button -->
+  <button class="chat-fab" id="chatFab" aria-label="Open AI assistant" aria-expanded="false">
+    <span class="chat-fab-icon chat-fab-open" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+        <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 10H6V10h12v2Zm0-3H6V7h12v2Z"/>
+      </svg>
+    </span>
+    <span class="chat-fab-icon chat-fab-close" aria-hidden="true" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </svg>
+    </span>
+    <span class="chat-fab-label">Pregunta a la IA de Elena</span>
+  </button>
+
+  <!-- Chat panel -->
+  <aside class="chat-panel" id="chatPanel" aria-hidden="true">
+
+    <!-- Panel header -->
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <span class="chat-avatar" aria-hidden="true">EF</span>
+        <div>
+          <p class="chat-title">Asistente de Elena</p>
+          <p class="chat-subtitle" id="chatStatus">Con tecnología Gemini 3.8 Flash</p>
+        </div>
+      </div>
+      <button class="chat-settings-btn" id="chatSettingsBtn" aria-label="API key settings" title="Configurar API Key">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18">
+          <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- API Key settings panel (shown when no key or settings open) -->
+    <div class="chat-apikey-panel" id="chatApiKeyPanel">
+      <p class="apikey-info">
+        Introduce tu <strong>Gemini API Key</strong> para activar el asistente.<br>
+        Se guarda solo en tu navegador y nunca sale del código.
+      </p>
+      <div class="apikey-input-row">
+        <input
+          type="password"
+          id="apiKeyInput"
+          class="apikey-input"
+          placeholder="AIzaSy..."
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button class="apikey-save-btn" id="apiKeySave">Guardar</button>
+      </div>
+      <button class="apikey-delete-btn" id="apiKeyDelete">🗑 Eliminar API Key guardada</button>
+    </div>
+
+    <!-- Messages area -->
+    <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-label="Chat conversation">
+      <!-- Welcome message injected by JS -->
+    </div>
+
+    <!-- Input area -->
+    <div class="chat-input-area">
+      <div class="chat-input-row">
+        <textarea
+          id="chatInput"
+          class="chat-input"
+          placeholder="Pregunta sobre la formación, experiencia, habilidades..."
+          rows="1"
+          aria-label="Write your question"
+          disabled
+        ></textarea>
+        <button class="chat-send-btn" id="chatSend" aria-label="Send message" disabled>
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+      <p class="chat-disclaimer">Respuestas basadas en el perfil de Elena · No sustituyen contacto directo</p>
+    </div>
+
+  </aside>
+
+  <script src="script.js"></script>
+  <script src="chat.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', initChat);</script>
